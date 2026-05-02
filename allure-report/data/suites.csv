@@ -1,0 +1,6 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Sat May 02 14:28:26 IST 2026","Sat May 02 14:28:29 IST 2026","3270","testcases","SwagLab_Login_params_test","Test_SwagLab","","","test_Login_TC01[dataforlogin1]",""
+"passed","Sat May 02 14:28:25 IST 2026","Sat May 02 14:28:35 IST 2026","9157","testcases","SwagLab_Login_params_test","Test_SwagLab","","","test_Login_TC01[dataforlogin0]",""
+"passed","Sat May 02 15:42:54 IST 2026","Sat May 02 15:43:03 IST 2026","9382","testcases","SwagLab_Login_excel_test","Test_SwagLab","","","test_Login_TC01",""
+"passed","Sat May 02 14:28:28 IST 2026","Sat May 02 14:28:30 IST 2026","2362","testcases","SwagLab_Login_params_test","Test_SwagLab","","","test_Login_TC01[dataforlogin2]",""
+"passed","Sat May 02 14:28:27 IST 2026","Sat May 02 14:28:30 IST 2026","2723","testcases","SwagLab_Login_params_test","Test_SwagLab","","","test_Login_TC01[dataforlogin3]",""

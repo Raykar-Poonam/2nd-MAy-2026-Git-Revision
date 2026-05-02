@@ -1,0 +1,36 @@
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:16 Test Case test_Login_TC01 Started
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:17 Opening Browser & navigating to SwagLab Login Page
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:34 Entering Username for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:36 Entering Password for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:38 CLicking Login Button for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:40 Validating Login Status for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:46 Updating TestCase_Status_List as PASS for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:48 Updating Actual Result Column value in Excel FIle as Pass for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:50 Taking Pass Screenshot for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:53 Taking Allure Pass Screenshot for row = 2
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:34 Entering Username for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:36 Entering Password for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:38 CLicking Login Button for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:40 Validating Login Status for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:58 Updating TestCase_Status_List as PASS for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:60 Updating Actual Result Column value in Excel FIle as Fail for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:62 Taking Pass Screenshot for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:65 Taking Allure Pass Screenshot for row = 3
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:34 Entering Username for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:36 Entering Password for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:38 CLicking Login Button for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:40 Validating Login Status for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:58 Updating TestCase_Status_List as PASS for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:60 Updating Actual Result Column value in Excel FIle as Fail for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:62 Taking Pass Screenshot for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:65 Taking Allure Pass Screenshot for row = 4
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:34 Entering Username for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:36 Entering Password for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:38 CLicking Login Button for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:40 Validating Login Status for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:58 Updating TestCase_Status_List as PASS for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:60 Updating Actual Result Column value in Excel FIle as Fail for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:62 Taking Pass Screenshot for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:65 Taking Allure Pass Screenshot for row = 5
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:83 TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+INFO     Test_SwagLab:SwagLab_Login_excel_test.py:84 Test Case test_Login_TC01 Completed

@@ -1,0 +1,11 @@
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:14 Test Case test_Login_TC01 Started
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:15 Opening Browser & navigating to SwagLab Login Page
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:23 Entering Username
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:25 Entering Password
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:27 CLicking Login Button
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:29 Validating Login Status
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:46 Updating TestCase_Status_List as PASS 
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:48 Taking Pass Screenshot
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:51 Taking Allure Pass Screenshot
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:67 TestCase_Status_List['PASS']
+[32mINFO    [0m Test_SwagLab:SwagLab_Login_params_test.py:68 Test Case test_Login_TC01 Completed

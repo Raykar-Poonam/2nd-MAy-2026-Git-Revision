@@ -1,0 +1,338 @@
+2026-05-02 13:15:11,983 : INFO : Test_SwagLab : test_Login_TC01 : 13 : Test Case test_Login_TC01 Started
+2026-05-02 13:15:11,985 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 13:15:11,986 : INFO : Test_SwagLab : test_Login_TC01 : 22 : Entering Username
+2026-05-02 13:15:12,768 : INFO : Test_SwagLab : test_Login_TC01 : 24 : Entering Password
+2026-05-02 13:15:12,939 : INFO : Test_SwagLab : test_Login_TC01 : 26 : CLicking Login Button
+2026-05-02 13:15:18,220 : INFO : Test_SwagLab : test_Login_TC01 : 28 : Validating Login Status
+2026-05-02 13:15:18,243 : INFO : Test_SwagLab : test_Login_TC01 : 31 : Login Status Validated
+2026-05-02 13:15:18,243 : INFO : Test_SwagLab : test_Login_TC01 : 32 : Test Case test_Login_TC01 Passed
+2026-05-02 13:15:18,244 : INFO : Test_SwagLab : test_Login_TC01 : 33 : Taking Pass Screenshot
+2026-05-02 13:15:18,414 : INFO : Test_SwagLab : test_Login_TC01 : 44 : Test Case test_Login_TC01 Completed
+2026-05-02 14:27:55,889 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:27:55,894 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:27:55,894 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:27:56,275 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:27:56,275 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:27:56,275 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:27:56,920 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:27:56,925 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:27:56,925 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:27:56,944 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:27:56,945 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:27:56,946 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:27:58,137 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:27:58,153 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:27:58,165 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:27:58,209 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:27:58,429 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:27:58,492 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:27:58,509 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:27:58,568 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:27:58,808 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:27:58,809 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:27:58,865 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:27:58,865 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:27:58,870 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:27:58,872 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:27:58,873 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:27:58,892 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:27:58,893 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:27:59,252 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:27:59,905 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:27:59,906 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:27:59,911 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:27:59,926 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:28:00,199 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:00,199 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:00,210 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:00,210 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:03,815 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:28:03,835 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:28:03,837 : INFO : Test_SwagLab : test_Login_TC01 : 38 : Taking Pass Screenshot
+2026-05-02 14:28:04,025 : INFO : Test_SwagLab : test_Login_TC01 : 41 : Taking Allure Pass Screenshot
+2026-05-02 14:28:04,315 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:04,316 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:25,981 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:28:26,063 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:28:26,063 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:28:26,578 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:28:26,578 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:28:26,580 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:28:27,983 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:28:27,983 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:28:27,984 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:28:28,182 : INFO : Test_SwagLab : test_Login_TC01 : 14 : Test Case test_Login_TC01 Started
+2026-05-02 14:28:28,183 : INFO : Test_SwagLab : test_Login_TC01 : 15 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 14:28:28,184 : INFO : Test_SwagLab : test_Login_TC01 : 23 : Entering Username
+2026-05-02 14:28:28,338 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:28:28,677 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:28:28,865 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:28:28,969 : INFO : Test_SwagLab : test_Login_TC01 : 25 : Entering Password
+2026-05-02 14:28:28,993 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:28:28,999 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:28:29,529 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:28:29,575 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:28:29,576 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:28:29,587 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:28:29,677 : INFO : Test_SwagLab : test_Login_TC01 : 27 : CLicking Login Button
+2026-05-02 14:28:29,708 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:28:29,846 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:29,846 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:30,273 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:28:30,313 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:28:30,313 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:28:30,359 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:28:30,391 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:28:30,392 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Taking Pass Screenshot
+2026-05-02 14:28:30,433 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:28:30,540 : INFO : Test_SwagLab : test_Login_TC01 : 51 : Taking Allure Pass Screenshot
+2026-05-02 14:28:30,541 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:30,543 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:30,697 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:30,698 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 14:28:34,806 : INFO : Test_SwagLab : test_Login_TC01 : 29 : Validating Login Status
+2026-05-02 14:28:34,831 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Updating TestCase_Status_List as PASS 
+2026-05-02 14:28:34,831 : INFO : Test_SwagLab : test_Login_TC01 : 38 : Taking Pass Screenshot
+2026-05-02 14:28:35,002 : INFO : Test_SwagLab : test_Login_TC01 : 41 : Taking Allure Pass Screenshot
+2026-05-02 14:28:35,136 : INFO : Test_SwagLab : test_Login_TC01 : 67 : TestCase_Status_List['PASS']
+2026-05-02 14:28:35,137 : INFO : Test_SwagLab : test_Login_TC01 : 68 : Test Case test_Login_TC01 Completed
+2026-05-02 15:03:40,705 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:03:40,711 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:03:42,053 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:03:42,517 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:03:42,860 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:03:48,098 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:03:48,137 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:03:48,145 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:03:48,338 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:03:48,504 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:03:48,971 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:03:49,062 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:03:49,168 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:03:49,308 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:03:49,348 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:03:49,348 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:03:49,414 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:03:49,505 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:03:49,597 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS']
+2026-05-02 15:03:49,599 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:04:35,698 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:04:35,706 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:04:37,069 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:04:37,288 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:04:37,394 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:04:42,640 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:04:42,687 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:04:42,687 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:04:42,736 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:04:42,884 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:04:43,205 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:04:43,339 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:04:43,467 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:04:43,621 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:04:43,656 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:04:43,656 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:04:43,708 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:04:43,795 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:04:43,888 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS']
+2026-05-02 15:04:43,888 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:26:01,393 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:26:01,395 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:26:04,280 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:26:04,537 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:26:04,699 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:26:09,974 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:26:10,017 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:26:10,017 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:26:10,085 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:26:10,207 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:26:10,507 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:26:10,703 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:26:10,795 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:26:10,921 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:26:10,944 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:26:10,944 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:26:11,045 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:26:11,131 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:26:11,218 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS']
+2026-05-02 15:26:11,218 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:27:52,144 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:27:52,145 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:27:53,553 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:27:53,825 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:27:53,981 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:27:59,228 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:27:59,270 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:27:59,270 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:27:59,295 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:27:59,433 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:27:59,803 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:27:59,910 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:28:00,007 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:28:00,154 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:28:00,188 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:28:00,188 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:00,221 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:28:00,311 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:28:00,518 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 4
+2026-05-02 15:28:00,667 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 4
+2026-05-02 15:28:00,777 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 4
+2026-05-02 15:28:00,907 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 4
+2026-05-02 15:28:00,932 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 4
+2026-05-02 15:28:00,932 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:00,990 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 4
+2026-05-02 15:28:01,061 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 4
+2026-05-02 15:28:01,265 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 5
+2026-05-02 15:28:01,385 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 5
+2026-05-02 15:28:01,489 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 5
+2026-05-02 15:28:01,597 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 5
+2026-05-02 15:28:01,639 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 5
+2026-05-02 15:28:01,639 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:01,695 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 5
+2026-05-02 15:28:01,781 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 5
+2026-05-02 15:28:01,838 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-05-02 15:28:01,838 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:28:18,992 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:28:18,992 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:28:19,201 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:28:19,444 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:28:19,617 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:28:24,845 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:28:24,921 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:28:24,921 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:28:24,962 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:28:25,144 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:28:25,450 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:28:25,626 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:28:25,759 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:28:25,879 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:28:25,913 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:28:25,913 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:25,958 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:28:26,065 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:28:26,298 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 4
+2026-05-02 15:28:26,436 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 4
+2026-05-02 15:28:26,567 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 4
+2026-05-02 15:28:26,732 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 4
+2026-05-02 15:28:26,764 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 4
+2026-05-02 15:28:26,764 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:26,804 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 4
+2026-05-02 15:28:26,883 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 4
+2026-05-02 15:28:27,138 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 5
+2026-05-02 15:28:27,247 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 5
+2026-05-02 15:28:27,359 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 5
+2026-05-02 15:28:27,502 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 5
+2026-05-02 15:28:27,530 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 5
+2026-05-02 15:28:27,532 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:28:27,566 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 5
+2026-05-02 15:28:27,669 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 5
+2026-05-02 15:28:27,729 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-05-02 15:28:27,729 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:30:10,886 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:30:10,886 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:30:11,994 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 2
+2026-05-02 15:30:12,243 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 2
+2026-05-02 15:30:12,357 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 2
+2026-05-02 15:30:17,562 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 2
+2026-05-02 15:30:17,615 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for r = 2
+2026-05-02 15:30:17,615 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle with Pass
+2026-05-02 15:30:17,658 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for r = 2
+2026-05-02 15:30:17,812 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for r = 2
+2026-05-02 15:30:18,125 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 3
+2026-05-02 15:30:18,306 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 3
+2026-05-02 15:30:18,455 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 3
+2026-05-02 15:30:18,589 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 3
+2026-05-02 15:30:18,613 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 3
+2026-05-02 15:30:18,613 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:30:18,651 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 3
+2026-05-02 15:30:18,740 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 3
+2026-05-02 15:30:18,955 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 4
+2026-05-02 15:30:19,168 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 4
+2026-05-02 15:30:19,332 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 4
+2026-05-02 15:30:19,496 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 4
+2026-05-02 15:30:19,521 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 4
+2026-05-02 15:30:19,521 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:30:19,563 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 4
+2026-05-02 15:30:19,646 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 4
+2026-05-02 15:30:19,835 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for r = 5
+2026-05-02 15:30:20,029 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for r = 5
+2026-05-02 15:30:20,150 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for r = 5
+2026-05-02 15:30:20,268 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for r = 5
+2026-05-02 15:30:20,334 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for r = 5
+2026-05-02 15:30:20,334 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle with Fail
+2026-05-02 15:30:20,381 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for r = 5
+2026-05-02 15:30:20,456 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for r = 5
+2026-05-02 15:30:20,553 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-05-02 15:30:20,553 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:37:26,803 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:37:26,807 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:37:27,618 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 2
+2026-05-02 15:37:27,883 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 2
+2026-05-02 15:37:28,038 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 2
+2026-05-02 15:37:33,292 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 2
+2026-05-02 15:37:33,366 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for row = 2
+2026-05-02 15:37:33,366 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle as Pass for row = 2
+2026-05-02 15:37:33,419 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for row = 2
+2026-05-02 15:37:33,607 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for row = 2
+2026-05-02 15:37:34,008 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 3
+2026-05-02 15:37:34,190 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 3
+2026-05-02 15:37:34,346 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 3
+2026-05-02 15:37:34,539 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 3
+2026-05-02 15:37:34,565 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 3
+2026-05-02 15:37:34,565 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 3
+2026-05-02 15:37:34,607 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 3
+2026-05-02 15:37:34,732 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 3
+2026-05-02 15:37:34,998 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 4
+2026-05-02 15:37:35,238 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 4
+2026-05-02 15:37:35,408 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 4
+2026-05-02 15:37:35,573 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 4
+2026-05-02 15:37:35,622 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 4
+2026-05-02 15:37:35,622 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 4
+2026-05-02 15:37:35,668 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 4
+2026-05-02 15:37:35,787 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 4
+2026-05-02 15:37:35,998 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 5
+2026-05-02 15:37:36,178 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 5
+2026-05-02 15:37:36,319 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 5
+2026-05-02 15:37:36,494 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 5
+2026-05-02 15:37:36,523 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 5
+2026-05-02 15:37:36,523 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 5
+2026-05-02 15:37:36,571 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 5
+2026-05-02 15:37:36,665 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 5
+2026-05-02 15:37:36,831 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-05-02 15:37:36,831 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
+2026-05-02 15:42:54,178 : INFO : Test_SwagLab : test_Login_TC01 : 16 : Test Case test_Login_TC01 Started
+2026-05-02 15:42:54,179 : INFO : Test_SwagLab : test_Login_TC01 : 17 : Opening Browser & navigating to SwagLab Login Page
+2026-05-02 15:42:54,554 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 2
+2026-05-02 15:42:54,961 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 2
+2026-05-02 15:42:55,158 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 2
+2026-05-02 15:43:00,526 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 2
+2026-05-02 15:43:00,551 : INFO : Test_SwagLab : test_Login_TC01 : 46 : Updating TestCase_Status_List as PASS for row = 2
+2026-05-02 15:43:00,551 : INFO : Test_SwagLab : test_Login_TC01 : 48 : Updating Actual Result Column value in Excel FIle as Pass for row = 2
+2026-05-02 15:43:00,643 : INFO : Test_SwagLab : test_Login_TC01 : 50 : Taking Pass Screenshot for row = 2
+2026-05-02 15:43:00,736 : INFO : Test_SwagLab : test_Login_TC01 : 53 : Taking Allure Pass Screenshot for row = 2
+2026-05-02 15:43:00,956 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 3
+2026-05-02 15:43:01,157 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 3
+2026-05-02 15:43:01,293 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 3
+2026-05-02 15:43:01,500 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 3
+2026-05-02 15:43:01,534 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 3
+2026-05-02 15:43:01,534 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 3
+2026-05-02 15:43:01,557 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 3
+2026-05-02 15:43:01,633 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 3
+2026-05-02 15:43:01,800 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 4
+2026-05-02 15:43:02,009 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 4
+2026-05-02 15:43:02,180 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 4
+2026-05-02 15:43:02,358 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 4
+2026-05-02 15:43:02,409 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 4
+2026-05-02 15:43:02,409 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 4
+2026-05-02 15:43:02,430 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 4
+2026-05-02 15:43:02,508 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 4
+2026-05-02 15:43:02,839 : INFO : Test_SwagLab : test_Login_TC01 : 34 : Entering Username for row = 5
+2026-05-02 15:43:03,051 : INFO : Test_SwagLab : test_Login_TC01 : 36 : Entering Password for row = 5
+2026-05-02 15:43:03,206 : INFO : Test_SwagLab : test_Login_TC01 : 38 : CLicking Login Button for row = 5
+2026-05-02 15:43:03,358 : INFO : Test_SwagLab : test_Login_TC01 : 40 : Validating Login Status for row = 5
+2026-05-02 15:43:03,383 : INFO : Test_SwagLab : test_Login_TC01 : 58 : Updating TestCase_Status_List as PASS for row = 5
+2026-05-02 15:43:03,383 : INFO : Test_SwagLab : test_Login_TC01 : 60 : Updating Actual Result Column value in Excel FIle as Fail for row = 5
+2026-05-02 15:43:03,399 : INFO : Test_SwagLab : test_Login_TC01 : 62 : Taking Pass Screenshot for row = 5
+2026-05-02 15:43:03,474 : INFO : Test_SwagLab : test_Login_TC01 : 65 : Taking Allure Pass Screenshot for row = 5
+2026-05-02 15:43:03,560 : INFO : Test_SwagLab : test_Login_TC01 : 83 : TestCase_Status_List['PASS', 'PASS', 'PASS', 'PASS']
+2026-05-02 15:43:03,560 : INFO : Test_SwagLab : test_Login_TC01 : 84 : Test Case test_Login_TC01 Completed
